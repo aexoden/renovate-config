@@ -8,6 +8,9 @@
     // Enable automerge
     "github>aexoden/renovate-config:automerge",
 
+    // Treat crate versions pinned through regex managers as exact versions
+    "github>aexoden/renovate-config:crateVersioning",
+
     // Group ESLint updates
     "github>aexoden/renovate-config:groupESLint",
 

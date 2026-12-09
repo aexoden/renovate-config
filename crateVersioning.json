@@ -1,0 +1,16 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Treat crate versions pinned through regex managers as exact versions",
+
+  // The crate datasource defaults to cargo versioning, which reads a bare version such as "0.9.1" as the requirement
+  // "^0.9.1". A tool pinned under a `# renovate: datasource=crate` comment, such as one installed by
+  // taiki-e/install-action, is an exact version, but Renovate resolves the requirement to the latest compatible release
+  // and proposes no update until a release falls outside it. Semver versioning reads the value as the exact version.
+  "packageRules": [
+    {
+      "matchManagers": ["custom.regex"],
+      "matchDatasources": ["crate"],
+      "versioning": "semver"
+    }
+  ]
+}
