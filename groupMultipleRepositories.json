@@ -24,6 +24,12 @@
       "matchPackageNames": ["python"],
       "matchUpdateTypes": ["major", "minor", "patch"]
     },
+    // The rumdl action and rumdl-pre-commit release in step with rumdl itself.
+    {
+      "groupName": "rumdl",
+      "matchPackageNames": ["rumdl", "rvben/rumdl", "rvben/rumdl-pre-commit"],
+      "matchUpdateTypes": ["major", "minor", "patch"]
+    },
     {
       "groupName": "Rust",
       "matchPackageNames": ["rust"],
