@@ -27,6 +27,12 @@
     {
       "matchManagers": ["copier"],
       "automerge": false
+    },
+
+    // Never automerge updates of the norms prek hooks, which belong with its Copier template's
+    {
+      "matchPackageNames": ["aexoden/norms"],
+      "automerge": false
     }
   ],
 

@@ -14,6 +14,13 @@
       "matchPackageNames": ["node", "nodejs"],
       "matchUpdateTypes": ["major", "minor", "patch"]
     },
+    // A norms release covers both its prek hooks and its Copier template, whose updates also set the hooks' rev in
+    // prek.toml. The copier manager names the template by its URL.
+    {
+      "groupName": "norms",
+      "matchPackageNames": ["aexoden/norms", "/^https://github\\.com/aexoden/norms(\\.git)?/?$/i"],
+      "matchUpdateTypes": ["major", "minor", "patch"]
+    },
     {
       "groupName": "pnpm",
       "matchPackageNames": ["ghcr.io/pnpm/pnpm", "pnpm"],
