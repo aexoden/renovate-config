@@ -10,16 +10,17 @@
 
   "packageRules": [
     // Automerge minor and patch updates for v1.0.0+ packages
+    // These patterns see a tag's version with its v, if it has one
     {
       "matchUpdateTypes": ["minor", "patch"],
-      "matchCurrentVersion": "!/^0/",
+      "matchCurrentVersion": "!/^v?0/",
       "automerge": true
     },
 
     // Automerge patch updates for v0.x.x packages
     {
       "matchUpdateTypes": ["patch"],
-      "matchCurrentVersion": "/^0/",
+      "matchCurrentVersion": "/^v?0/",
       "automerge": true
     },
 
